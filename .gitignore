@@ -1,0 +1,6 @@
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
