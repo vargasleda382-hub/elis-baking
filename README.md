@@ -61,6 +61,11 @@ completo de tarjeta ni el CVV.
 4. **Authentication → Users** → crea el usuario del panel y copia su ID.
 5. En el SQL Editor: `insert into administradores (user_id, nombre) values ('ID-COPIADO', 'Eli');`
 6. **Storage** → crea un bucket público `productos` para las fotos y guarda la URL en `productos.imagen_url`.
+7. **Project Settings → API Keys** → copia la URL del proyecto y la *publishable key* (o *anon key*)
+   y ponlas en `SB_URL` y `SB_KEY`, al inicio del `<script>` de `admin.html`.
+   Con eso el panel pide correo y contraseña (el usuario del paso 4) y lee los pedidos
+   de la base de datos. Si se dejan vacías, el panel sigue funcionando con el PIN `2026`
+   y los pedidos guardados en el navegador.
 
 ## Cómo desplegar en GitHub Pages
 1. Sube los archivos y `.nojekyll` a la raíz del repositorio `elis-baking`.
